@@ -198,8 +198,7 @@ File: `.github/workflows/terraform.yml`
 
 ### 6. GitHub Actions – approved apply
 ![Approved apply](screenshots/6-approved-apply.png)
-![Approval](screenshots/6a-approval.png)
-![Environment protection](screenshots/6b-environment.png)
+
 
 ### 7. Web app running in the browser
 ![Web app](screenshots/7-web-app.png)
