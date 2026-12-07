@@ -25,7 +25,7 @@ resource "azurerm_container_group" "aci" {
     name   = "cloudscale-web"
     image  = var.docker_image
     cpu    = "0.5"
-    memory = "1.0"
+    memory = "1.5"
 
     ports {
       port     = 80
